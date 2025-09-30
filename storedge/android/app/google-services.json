@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "623361079185",
+    "project_id": "storedge-fc915",
+    "storage_bucket": "storedge-fc915.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623361079185:android:3fa88da187e1c8f9d1cc30",
+        "android_client_info": {
+          "package_name": "com.example.storedge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdKWlr4Bw1rYCMTFhFxI5qa1bsYwwSteA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
